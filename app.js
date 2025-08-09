@@ -2,16 +2,14 @@
 const amigos = []
 
 function adicionarAmigo() {
-    document.getElementById("amigo")
+   let input = document.getElementById("amigo")
     let nome = input.value.trim();
     if (nome == '') {
         alert('Coloque um nome!')
-    } else {
+    } 
 
-    }
+    amigos.push(nome);
 }
-
-amigos.push();
 
 function limparCampo() {
     nome = document.getElementById('amigo');
