@@ -24,8 +24,8 @@ function atualizarLista() {
 
     for (let i = 0; i < amigos.length; i++) {
         const item = document.createElement('li');
-        
-        item.textContent= amigos[i];
+
+        item.textContent = amigos[i];
 
         lista.appendChild(item);
     }
@@ -33,16 +33,15 @@ function atualizarLista() {
 }
 
 function sortearAmigo() {
-      if (amigos.length === 0) {
+    if (amigos.length === 0) {
         alert("Adicione pelo menos um amigo antes de sortear!");
         return;
     }
 
-    // Escolhe um índice aleatório
+
     const indiceSorteado = Math.floor(Math.random() * amigos.length);
     const amigoSorteado = amigos[indiceSorteado];
 
-    // Mostra o resultado no elemento <ul id="resultado">
     const resultadoLista = document.getElementById("resultado");
     resultadoLista.innerHTML = `<li>${amigoSorteado}</li>`;
 }
