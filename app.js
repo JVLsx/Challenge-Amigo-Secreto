@@ -30,7 +30,6 @@ function atualizarLista() {
         lista.appendChild(item);
     }
 
-
 }
 
 function sortearAmigo() {
