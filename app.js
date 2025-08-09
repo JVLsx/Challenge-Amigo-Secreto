@@ -24,9 +24,7 @@ function atualizarLista() {
 
     for (let i = 0; i < amigos.length; i++) {
         const item = document.createElement('li');
-
         item.textContent = amigos[i];
-
         lista.appendChild(item);
     }
 
